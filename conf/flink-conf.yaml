@@ -1,0 +1,4 @@
+jobmanager.rpc.address: jobmanager
+jobmanager.rpc.port: 6123
+rest.address: jobmanager
+rest.port: 8081
